@@ -1,0 +1,6 @@
+{
+  "name": "Tamale Specialist Eye Clinic",
+  "description": "Modern, patient-centred specialist eye clinic website for Tamale, Ghana, featuring comprehensive eye care services and direct WhatsApp appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
